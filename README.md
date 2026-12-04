@@ -5,8 +5,8 @@ own server:
 
 - **Changes:** see what was added, moved or replaced on the network.
 - **Firmware:** see which devices run firmware with a known vulnerability.
-- **Drawings and documents:** engineering drawings and documents that stay
-  up to date with the network.
+- **Drawings and documents:** engineering drawings that map the network's
+  segmentation, and documents, all kept up to date with the network.
 
 This is the place to ask questions, share what worked on your plant and
 tell us what is missing. There is no code here.
