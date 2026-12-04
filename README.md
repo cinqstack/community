@@ -21,10 +21,6 @@ Please leave out anything that identifies your site: IP addresses, host
 names, device names and configs. Describe the setup instead
 ("a Purdue level 2 switch behind a firewall").
 
-## Pro and Enterprise
-
-Write to support@cinqstack.com with your licence ID.
-
 ## Security
 
 Please don't report vulnerabilities here. Email security@cinqstack.com.
